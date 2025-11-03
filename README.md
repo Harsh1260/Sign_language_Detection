@@ -18,7 +18,7 @@ Quick start
 
 1. Create and activate a Python virtual environment (optional but recommended):
 
-   source gemini_env/bin/activate
+   source .venv/bin/activate
 
 2. Install dependencies:
 
@@ -31,6 +31,14 @@ Quick start
 4. Evaluate or run inference:
 
    python result.py
+
+5. Run the model:
+
+   python text.py spell --ckpt runs_simple/best.pt
+
+6. To hear the audio(Linux):
+
+   ffplay -nodisp -autoexit 'File name'
 
 Notes
 

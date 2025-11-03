@@ -8,6 +8,7 @@ pillow
 matplotlib
 dotenv
 groq
+gTTS
 
 # PyTorch is intentionally omitted here; install with the correct CUDA/CPU wheel from https://pytorch.org/
 # Example CPU install:
